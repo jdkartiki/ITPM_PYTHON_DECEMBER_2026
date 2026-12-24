@@ -195,9 +195,7 @@ class ShoppingCart:
 def find_product(products, product_id):
 
     for product in products:
-
         if product.product_id == product_id:
-
             return product
 
     raise ProductNotFoundException("Product ID does not exist.")
@@ -242,9 +240,7 @@ while True:
         if choice == 1:
 
             print("\n========== AVAILABLE PRODUCTS ==========")
-
             for product in products:
-
                 product.display_product()
 
         # ------------------------------------------------
@@ -254,29 +250,21 @@ while True:
         elif choice == 2:
 
             try:
-
                 product_id = int(input("Enter Product ID: "))
-
                 product = find_product(products,product_id)
-
                 quantity = int(input("Enter Quantity: "))
-
                 cart.add_product(product,quantity)
 
             except ValueError:
-
                 print("\nError: Please enter valid numeric data.")
 
             except ProductNotFoundException as e:
-
                 print("\nError:", e)
 
             except InvalidQuantityException as e:
-
                 print("\nError:", e)
 
             except InsufficientStockException as e:
-
                 print("\nError:", e)
 
         # ------------------------------------------------
@@ -286,17 +274,13 @@ while True:
         elif choice == 3:
 
             try:
-
                 product_id = int(input("Enter Product ID: "))
-
                 cart.remove_product(product_id)
 
             except ValueError:
-
                 print("\nError: Product ID must be numeric.")
 
             except ProductNotFoundException as e:
-
                 print("\nError:", e)
 
         # ------------------------------------------------
@@ -306,27 +290,20 @@ while True:
         elif choice == 4:
 
             try:
-
                 product_id = int(input("Enter Product ID: "))
-
                 quantity = int(input("Enter New Quantity: "))
-
                 cart.update_quantity(product_id,quantity)
 
             except ValueError:
-
                 print("\nError: Please enter valid numeric data.")
 
             except ProductNotFoundException as e:
-
                 print("\nError:", e)
 
             except InvalidQuantityException as e:
-
                 print("\nError:", e)
 
             except InsufficientStockException as e:
-
                 print("\nError:", e)
 
         # ------------------------------------------------
@@ -336,11 +313,9 @@ while True:
         elif choice == 5:
 
             try:
-
                 cart.display_cart()
 
             except EmptyCartException as e:
-
                 print("\nError:", e)
 
         # ------------------------------------------------
@@ -352,7 +327,6 @@ while True:
             try:
 
                 if len(cart.cart_items) == 0:
-
                     raise EmptyCartException("Cart is empty.")
 
                 total = cart.calculate_total()
@@ -360,7 +334,6 @@ while True:
                 print("\nTotal Cart Amount :: ₹",total)
 
             except EmptyCartException as e:
-
                 print("\nError:", e)
 
         # ------------------------------------------------
@@ -370,11 +343,9 @@ while True:
         elif choice == 7:
 
             try:
-
                 cart.checkout()
 
             except EmptyCartException as e:
-
                 print("\nError:", e)
 
         # ------------------------------------------------
@@ -387,9 +358,7 @@ while True:
             break
 
         else:
-
             print("\nError: Invalid menu choice.")
 
     except ValueError:
-
         print("\nError: Please enter a numeric menu choice.")
