@@ -1,0 +1,20 @@
+
+------- PATIENT DEATILS -------------
+Patient ID :: 1
+Patient NAme :: Ram
+Patient Age :: 30
+Patient Disease :: Fever
+Consulation Fees :: 500.0
+Medical Charges :: 500.0
+Service Charges :: 25.0
+Total Bill :: 1025.0
+
+------- PATIENT DEATILS -------------
+Patient ID :: 2
+Patient NAme :: Raj
+Patient Age :: 40
+Patient Disease :: Cold and Fever
+Consulation Fees :: 1000.0
+Medical Charges :: 500.0
+Service Charges :: 50.0
+Total Bill :: 1550.0

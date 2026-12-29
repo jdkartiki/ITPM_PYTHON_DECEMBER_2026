@@ -1,0 +1,42 @@
+Question 2: Hospital Patient Management System
+A hospital wants to develop a Patient Management System to maintain patient details, calculate medical expenses and store patient records in a file.
+
+Write a Python program using OOP, File Handling, Exception Handling and Modules.
+
+Requirements:
+1. Create a class named Patient with the following attributes:
+  - Patient ID
+  - Patient Name
+  - Age
+  - Disease Name
+  - Consultation Fee
+  - Medicine Charges
+2. Create the following methods:
+  - accept_details() – Accept patient information.
+  - calculate_bill() – Calculate the total medical bill.
+  - display_details() – Display patient information and bill details.
+3. Calculate the total bill using the following conditions:
+  - Consultation Fee
+  - Medicine Charges
+  - Hospital Service Charges = 5% of Consultation Fee.
+Total Bill = Consultation Fee + Medicine Charges + Hospital Service Charges.
+4. Implement Exception Handling to:
+  - Handle invalid age input.
+  - Handle negative consultation fees and medicine charges.
+  - Handle non-numeric values.
+  - Handle file-related errors.
+5. Use File Handling to:
+  - Store patient details and billing information in patient_records.txt.
+  - Read and display all patient records from the file.
+6. Create a separate module named hospital_module.py containing a function to calculate the hospital service charges.
+7. Import and use the module in the main program.
+Expected Output:
+
+Display patient details, consultation fee, medicine charges, service charges, total medical bill and saved patient records.
+
+Marks Distribution:
+- Class, Object and Methods: 5 Marks
+- Bill Calculation: 5 Marks
+- Exception Handling: 5 Marks
+- File Handling (Write and Read): 5 Marks
+- Module Creation and Importing: 5 Marks
